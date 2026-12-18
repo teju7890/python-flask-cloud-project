@@ -3,7 +3,7 @@ pipeline {
  
    environment {
        IMAGE_NAME = "pujaritejaswini/python-flask-project:latest"
-       EC2_HOST = "3.109.3.208"
+       EC2_HOST = "3.111.34.243"
    }
  
    stages {
